@@ -51,7 +51,7 @@ export const HERO_PRODUCTS: HeroProduct[] = [
     depthCm: 4.5,
     weightKg: 6.8,
     orientation: "SQUARE",
-    price: 13500000, // ₦135,000 NGN
+    price: 50000000, // ₦500,000 NGN
     currency: "NGN",
     stock: 1,
     status: "PUBLISHED",
@@ -106,7 +106,7 @@ export const HERO_PRODUCTS: HeroProduct[] = [
     depthCm: 4.5,
     weightKg: 6.5,
     orientation: "PORTRAIT",
-    price: 13500000, // ₦135,000 NGN
+    price: 50000000, // ₦500,000 NGN
     currency: "NGN",
     stock: 1,
     status: "PUBLISHED",

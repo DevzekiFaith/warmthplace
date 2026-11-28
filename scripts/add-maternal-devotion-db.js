@@ -21,7 +21,7 @@ const artwork = {
   depthCm: 4.5,
   weightKg: 6.5,
   orientation: 'PORTRAIT',
-  price: 13500000, // ₦135,000 NGN (135,000 * 100 kobo)
+  price: 50000000, // ₦500,000 NGN (500,000 * 100 kobo)
   currency: 'NGN',
   stock: 1,
   status: 'PUBLISHED',
