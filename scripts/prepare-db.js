@@ -71,21 +71,24 @@ PAYMENT_PROVIDER="mock"
     console.log("[prepare-db] Prisma client already generated or locked by dev server.");
   }
 
-  // Ensure newest artwork is registered in DB
+  // Ensure newest artworks are registered in DB
   try {
-    const addMaternalScript = path.join(__dirname, "add-maternal-devotion-db.js");
-    if (fs.existsSync(addMaternalScript)) {
-      execSync(`node "${addMaternalScript}"`, {
-        cwd: projectRoot,
-        stdio: "inherit",
-        env: {
-          ...process.env,
-          DATABASE_URL: `file:${prismaDb}`,
-        },
-      });
+    const scripts = ["add-maternal-devotion-db.js", "add-maternal-radiance-db.js"];
+    for (const scr of scripts) {
+      const scrPath = path.join(__dirname, scr);
+      if (fs.existsSync(scrPath)) {
+        execSync(`node "${scrPath}"`, {
+          cwd: projectRoot,
+          stdio: "inherit",
+          env: {
+            ...process.env,
+            DATABASE_URL: `file:${prismaDb}`,
+          },
+        });
+      }
     }
   } catch (err) {
-    console.warn("[prepare-db] Notice registering maternal devotion artwork:", err.message);
+    console.warn("[prepare-db] Notice registering maternal series artworks:", err.message);
   }
 
   console.log("[prepare-db] Database ready for Next.js build.");

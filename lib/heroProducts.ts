@@ -32,6 +32,61 @@ export interface HeroProduct {
 
 export const HERO_PRODUCTS: HeroProduct[] = [
   {
+    id: "hero-maternal-radiance-azure-backcarry",
+    slug: "maternal-radiance-azure-backcarry",
+    title: "Maternal Radiance: The Sacred Back-Carry in Azure & Pearls",
+    department: "ART",
+    category: "ORIGINAL_PAINTING",
+    productType: "ORIGINAL",
+    editionSize: null,
+    description:
+      "A luminous, heartwarming mixed-media masterwork celebrating the enduring tradition of African maternal bonding and babywearing (the back-carry). Against an electric royal azure felted ground, a radiant mother gently cradles her smiling toddler strapped securely to her back. The child peeks over her shoulder with an infectious grin, radiating joy, security, and pure contentment.\n\nThe mother's garment and carrier wrap are sculpted with hundreds of dimensional, hand-applied white pearl beads and textured ochre-yellow mineral relief that catch ambient daylight with tactile brilliance. Executed with sculpted sand-and-mineral impasto across the figures' expressive skin tones, this work honors the sacred, generational rhythm of maternal care.\n\nDesigned as the companion piece to 'Maternal Devotion: The Sacred Embrace in Emerald Mosaic', this original 1-of-1 statement canvas is hand-signed by Nkem Agbo, framed in handcrafted natural oak, and delivered with an authenticated studio certificate of provenance and museum white-glove packaging.",
+    medium:
+      "High-relief mixed-media collage, hand-sewn pearl beads, mineral impasto relief, and authentic woven textile on royal azure felted canvas, presented in a natural oak timber frame",
+    materials:
+      "Hand-applied white spherical pearls and seed beads, textured ochre-gold carrier wrap, mineral sand impasto, artist acrylics and oil pastels on stretched cobalt azure felt linen, solid natural oak floater frame",
+    year: 2026,
+    widthCm: 100,
+    heightCm: 100,
+    depthCm: 4.5,
+    weightKg: 6.8,
+    orientation: "SQUARE",
+    price: 13500000, // ₦135,000 NGN
+    currency: "NGN",
+    stock: 1,
+    status: "PUBLISHED",
+    enquiryOnly: false,
+    shippingClass: "FRAGILE",
+    artist: {
+      name: "Nkem Agbo",
+      slug: "nkem-agbo",
+      discipline: "Contemporary Painter & Mixed-Media Impasto Colorist",
+      location: "Enugu & Lagos, Nigeria",
+    },
+    images: [
+      {
+        url: "/images/catalogue/maternal-radiance-azure-backcarry-room.jpg",
+        alt: "Maternal Radiance: The Sacred Back-Carry in Azure & Pearls displayed in contemporary living room interior",
+        position: 0,
+      },
+      {
+        url: "/images/catalogue/maternal-radiance-azure-backcarry.jpg",
+        alt: "Maternal Radiance: The Sacred Back-Carry in Azure & Pearls framed in natural oak by Nkem Agbo",
+        position: 1,
+      },
+      {
+        url: "/images/catalogue/maternal-radiance-azure-backcarry-canvas.jpg",
+        alt: "Maternal Radiance: The Sacred Back-Carry in Azure & Pearls pure canvas detail view",
+        position: 2,
+      },
+      {
+        url: "/images/catalogue/maternal-radiance-azure-backcarry-process.jpg",
+        alt: "Artist Nkem Agbo hand-applying dimensional pearl beadwork in studio",
+        position: 3,
+      },
+    ],
+  },
+  {
     id: "hero-maternal-devotion-emerald-mosaic",
     slug: "maternal-devotion-emerald-mosaic",
     title: "Maternal Devotion: The Sacred Embrace in Emerald Mosaic",
